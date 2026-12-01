@@ -25,7 +25,7 @@ private final OrderService orderService;
         this.orderService = orderService;
     }
 
-   @PostMapping 
+   @PostMapping
     public String createOrder(@RequestBody InputOrderDTO order) {
         orderService.createOrder(order);
         return "Order created successfully";
